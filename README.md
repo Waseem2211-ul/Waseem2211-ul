@@ -1,6 +1,6 @@
 <img src="assets/horizon.webp" width="100%" alt="Mohammed Waseem A — AI applications and full-stack engineering">
 
-[Portfolio](https://waseem-info.vercel.app/) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/mohammed-waseem-a-921239376) &nbsp; · &nbsp; [Try CareerVerse AI](https://careerverse-ai-4e7w.onrender.com/) &nbsp; · &nbsp; [Tour CampusOS](https://github.com/Waseem2211-ul/CampusOS/tree/main/screenshots)
+[LinkedIn](https://www.linkedin.com/in/mohammed-waseem-a-921239376) &nbsp; · &nbsp; [Try CareerVerse AI](https://careerverse-ai-4e7w.onrender.com/) &nbsp; · &nbsp; [Tour CampusOS](https://github.com/Waseem2211-ul/CampusOS/tree/main/screenshots)
 
 I’m Waseem, a computer science student graduating in 2028. My two favourite projects started with questions I hear on campus — *“What should I learn next?”* and *“Which page was that on?”*
 
